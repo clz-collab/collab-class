@@ -1,0 +1,161 @@
+﻿ID_OS;Data;Equipamento;Tecnico;Custo_Peca;Tempo_Parada_Min;Status
+OS-101;01/01/26;prensa hidraulica;Ana Souza;R$ 2.100,00;135 minutos;Concluído
+OS-102;2026-01-07;Torno CNC 01;Juliana M.;R$240,00;2h15m;concluido
+OS-103;11/04/26;compressor principal;Marcos Lima;R$85,50;25m;PENDENTE
+OS-104;26/03/2026;Gerador Diesel;Fernanda Costa;1200,50;4h;Aberto
+OS-105;2026-01-02;Centro de Usinagem;Ana Souza;680,00;1h45m;CONCLUIDO
+OS-106;07/03/26;fresa universal;roberto alves;R$150,00;1h30m;ABERTO
+OS-107;22/02/26;Torno CNC 01;CARLOS SILVA;680,00;25 min;ABERTO
+OS-108;7-03-2026;EMPILHADEIRA ELÉTRICA;ANA SOUZA;150.00;3h;ABERTO
+OS-109;19-04-2026;retifica plana;Ana S.;R$ 85,50;240;concluido
+OS-110;20/04/2026;EMPILHADEIRA ELÉTRICA;Roberto A.;1200,50;120;ABERTO
+OS-111;22/01/26;Retífica Plana;Marcos L.;R$150,00;15m;Aberto
+OS-112;28/01/26;prensa hidraulica;marcos lima;R$ 1.200,50;2h15m;Pendente
+OS-113;12/01/26;Prensa Hidráulica;Ana Souza;R$85,50;240;Aberto
+OS-114;22-02-2026;Compressor Princ.;Roberto A.;240.00;3h;PENDENTE
+OS-115;15-03-2026;fresa universal;Ana Souza;R$ 450,00;135 min;Aberto
+OS-116;03/01/2026;Prensa Hidráulica;CARLOS SILVA;85.50;60 minutos;CONCLUÍDO
+OS-116;03/01/2026;Prensa Hidráulica;CARLOS SILVA;85.50;60 minutos;CONCLUÍDO
+OS-117;24-02-2026;PRENSA HIDRÁULICA;fernanda costa;R$ 85,50;150 minutos;pendente
+OS-118;15/04/2026;Fresa Universal;FERNANDA COSTA;R$ 4.250,90;45 min;CONCLUÍDO
+OS-119;5-04-2026;Compressor Princ.;fernanda costa;R$85,50;210;CONCLUÍDO
+OS-119;5-04-2026;Compressor Princ.;fernanda costa;R$85,50;210;CONCLUÍDO
+OS-120;2026-01-03;COMPRESSOR PRINCIPAL;F. Costa;R$240,00;15 min;Pendente
+OS-121;9-04-2026;CENTRO DE USINAGEM;Juliana M.;150.00;60 min;CONCLUÍDO
+OS-122;24/01/26;Torno CNC-01;Roberto A.;1200.50;15;Concluído
+OS-123;2026-01-22;Empilhadeira Elétrica;roberto alves;R$ 1.450,00;135;PENDENTE
+OS-124;2026-03-09;retifica plana;Marcos L.;150,00;1h45m;Concluído
+OS-125;20/04/2026;fresa universal;ROBERTO ALVES;150,00;25 min;pendente
+OS-126;15/02/26;torno cnc-01;Juliana Mendes;150,00;25;ABERTO
+OS-127;09/02/26;Prensa Hidraulica;ANA SOUZA;R$1200,50;60;Concluido
+OS-128;02/03/2026;retifica plana;JULIANA MENDES;R$150,00;120 minutos;Aberto
+OS-129;2026-01-03;torno cnc-01;roberto alves;680.00;15m;Pendente
+OS-130;2026-03-07;FRESA UNIVERSAL;Roberto A.;1450.00;45 min;Concluido
+OS-131;06/01/26;empilhadeira eletrica;marcos lima;R$ 4.250,90;90;Pendente
+OS-132;27-02-2026;Retifica Plana;ana souza;R$ 0,00;1h30m;Pendente
+OS-133;12-03-2026;Retífica Plana;CARLOS SILVA;150,00;15;aberto
+OS-134;24/03/26;Empilhadeira Elétrica;fernanda costa;R$ 320,75;180 minutos;CONCLUÍDO
+OS-135;12-02-2026;FRESA UNIVERSAL;ROBERTO ALVES;R$ 2.100,00;3h;aberto
+OS-135;12-02-2026;FRESA UNIVERSAL;ROBERTO ALVES;R$ 2.100,00;3h;aberto
+OS-136;11-04-2026;centro de usinagem;Ana S.;R$2100,00;150 min;ABERTO
+OS-137;13/03/2026;Centro Usinagem;Ana S.;4250,90;105 minutos;PENDENTE
+OS-138;17-02-2026;Compressor Principal;MARCOS LIMA;85.50;2h30m;concluido
+OS-139;01/02/2026;PRENSA HIDRÁULICA;Roberto Alves;R$890,00;150 min;ABERTO
+OS-139;01/02/2026;PRENSA HIDRÁULICA;Roberto Alves;R$890,00;150 min;ABERTO
+OS-140;16-04-2026;prensa hidraulica;Juliana Mendes;R$ 4.250,90;210 minutos;concluido
+OS-141;2026-04-02;Fresa Univ.;Ana S.;2100,00;210 minutos;ABERTO
+OS-142;27-04-2026;COMPRESSOR PRINCIPAL;FERNANDA COSTA;4250.90;4h;aberto
+OS-143;9-02-2026;FRESA UNIVERSAL;ANA SOUZA;450,00;120;concluido
+OS-144;2026-02-13;Prensa Hidráulica;F. Costa;R$450,00;90;Concluido
+OS-145;25/04/2026;EMPILHADEIRA ELÉTRICA;CARLOS SILVA;R$320,75;240 minutos;ABERTO
+OS-146;2026-02-16;CENTRO DE USINAGEM;Fernanda Costa;680,00;150 minutos;Aberto
+OS-147;05/04/2026;Empilhadeira Elétrica;Carlos S.;R$150,00;30;pendente
+OS-148;7-03-2026;Retifica Plana;FERNANDA COSTA;R$4250,90;60;Pendente
+OS-149;2026-01-12;Fresa Universal;carlos silva;R$ 240,00;135 min;concluido
+OS-150;22/04/2026;PRENSA HIDRÁULICA;JULIANA MENDES;4250,90;30;CONCLUIDO
+OS-150;22/04/2026;PRENSA HIDRÁULICA;JULIANA MENDES;4250,90;30;CONCLUIDO
+OS-151;19/01/2026;CENTRO DE USINAGEM;fernanda costa;85.50;25m;ABERTO
+OS-152;26/01/2026;RETÍFICA PLANA;JULIANA MENDES;85,50;15 minutos;Pendente
+OS-153;12-04-2026;COMPRESSOR PRINCIPAL;ANA SOUZA;R$1450,00;105 minutos;ABERTO
+OS-154;2026-03-11;FRESA UNIVERSAL;fernanda costa;R$4250,90;135 minutos;Pendente
+OS-155;28/04/26;COMPRESSOR PRINCIPAL;ANA SOUZA;4250,90;1h15m;ABERTO
+OS-156;18/03/2026;Prensa Hidráulica;Ana S.;890.00;180 minutos;ABERTO
+OS-157;15/04/2026;FRESA UNIVERSAL;Ana S.;3100.00;1h;PENDENTE
+OS-158;14/03/26;RETÍFICA PLANA;MARCOS LIMA;320.75;25 min;Pendente
+OS-159;2026-02-07;GERADOR DIESEL;JULIANA MENDES;85.50;60 min;Pendente
+OS-160;2026-03-01;Centro de Usinagem;CARLOS SILVA;3100.00;150 minutos;Concluído
+OS-161;16-03-2026;GERADOR DIESEL;Ana Souza;R$320,75;25;pendente
+OS-162;19/01/2026;compressor principal;ROBERTO ALVES;85.50;25 minutos;ABERTO
+OS-163;25-02-2026;Gerador D.;Marcos L.;R$ 320,75;135;concluido
+OS-164;22/03/2026;compressor principal;Ana Souza;R$ 150,00;90 minutos;ABERTO
+OS-165;10/04/2026;Prensa Hidraulica;JULIANA MENDES;R$3100,00;25 min;PENDENTE
+OS-166;14/02/2026;prensa hidraulica;marcos lima;R$ 85,50;30m;ABERTO
+OS-167;15/03/2026;GERADOR DIESEL;Juliana M.;R$320,75;105;Aberto
+OS-168;24/04/26;Centro de Usinagem;carlos silva;R$ 2.100,00;3h30m;Aberto
+OS-169;16-02-2026;centro de usinagem;Roberto A.;R$2100,00;25 minutos;pendente
+OS-170;11/03/2026;Compressor Princ.;F. Costa;R$320,75;240;Pendente
+OS-171;09/03/26;Fresa Univ.;Roberto Alves;R$2100,00;90;CONCLUÍDO
+OS-172;20-03-2026;Gerador Diesel;ANA SOUZA;1200.50;60 minutos;aberto
+OS-173;2026-01-01;Compressor Princ.;Roberto Alves;R$1200,50;25 min;Concluido
+OS-174;2026-01-21;GERADOR DIESEL;ROBERTO ALVES;R$680,00;105 min;PENDENTE
+OS-175;2026-02-13;Compressor Principal;Marcos L.;450,00;240;PENDENTE
+OS-176;27-03-2026;COMPRESSOR PRINCIPAL;Roberto A.;450,00;120 minutos;pendente
+OS-177;2026-02-23;empilhadeira eletrica;Fernanda Costa;R$450,00;180 minutos;PENDENTE
+OS-178;16/02/2026;Compressor Princ.;Carlos S.;R$85,50;15 min;PENDENTE
+OS-179;3-02-2026;Centro Usinagem;Roberto A.;R$ 2.100,00;4h;ABERTO
+OS-180;11-04-2026;Torno CNC-01;ANA SOUZA;R$ 240,00;90;ABERTO
+OS-181;2026-01-15;Centro de Usinagem;CARLOS SILVA;R$ 4.250,90;1h;pendente
+OS-182;8-02-2026;compressor principal;Ana Souza;R$1450,00;135 min;PENDENTE
+OS-183;8-02-2026;CENTRO DE USINAGEM;Marcos Lima;R$4250,90;60 min;Concluido
+OS-184;19/03/26;Empilhadeira E.;FERNANDA COSTA;R$240,00;240 minutos;concluido
+OS-184;19/03/26;Empilhadeira E.;FERNANDA COSTA;R$240,00;240 minutos;concluido
+OS-185;19/04/26;Centro Usinagem;Carlos S.;R$ 320,75;135;ABERTO
+OS-186;27/04/26;Prensa Hidraulica;ana souza;1450,00;150 min;Aberto
+OS-187;10-01-2026;torno cnc-01;juliana mendes;85,50;75 minutos;concluido
+OS-188;26/02/26;centro de usinagem;Marcos L.;4250,90;3h;Concluido
+OS-189;2026-01-05;Empilhadeira E.;Carlos S.;0.00;120;pendente
+OS-190;19-03-2026;Retífica Plana;juliana mendes;R$ 890,00;2h15m;Aberto
+OS-191;21-01-2026;CENTRO DE USINAGEM;carlos silva;0;60 minutos;Concluído
+OS-192;2026-02-18;EMPILHADEIRA ELÉTRICA;Marcos L.;1450.00;90;PENDENTE
+OS-193;09/04/2026;retifica plana;F. Costa;240,00;25m;ABERTO
+OS-194;2-03-2026;centro de usinagem;Carlos S.;85.50;150;CONCLUIDO
+OS-195;2026-02-05;fresa universal;roberto alves;240,00;210 min;Aberto
+OS-196;2026-03-28;Compressor Princ.;Ana Souza;R$ 2.100,00;30;Pendente
+OS-197;2026-03-01;Centro de Usinagem;Ana S.;R$ 1.200,50;180;pendente
+OS-198;17/03/2026;gerador diesel;Roberto Alves;3100,00;105;Concluido
+OS-199;14/04/2026;Gerador D.;Carlos Silva;450.00;25 min;PENDENTE
+OS-200;13/03/26;Gerador D.;Carlos Silva;2100.00;90 minutos;Concluido
+OS-201;27-03-2026;EMPILHADEIRA ELÉTRICA;Juliana Mendes;R$450,00;1h15m;Pendente
+OS-202;03/04/2026;Fresa Universal;Fernanda Costa;3100,00;210 min;Aberto
+OS-203;22/03/2026;Empilhadeira E.;Juliana M.;R$ 3.100,00;1h;Pendente
+OS-204;5-02-2026;Prensa Hidráulica;MARCOS LIMA;85,50;135 min;PENDENTE
+OS-204;5-02-2026;Prensa Hidráulica;MARCOS LIMA;85,50;135 min;PENDENTE
+OS-205;20/01/26;Torno CNC 01;MARCOS LIMA;450,00;15 min;CONCLUÍDO
+OS-206;2026-04-03;Torno CNC-01;juliana mendes;R$680,00;1h45m;CONCLUIDO
+OS-207;24/03/26;Fresa Universal;ana souza;R$ 4.250,90;150;pendente
+OS-208;16-04-2026;Empilhadeira E.;Ana Souza;R$450,00;25m;ABERTO
+OS-209;17/04/26;Torno CNC 01;Fernanda Costa;R$ 0,00;60 min;CONCLUIDO
+OS-210;11/03/2026;Torno CNC01;Juliana M.;150.00;90 min;ABERTO
+OS-210;11/03/2026;Torno CNC01;Juliana M.;150.00;90 min;ABERTO
+OS-211;3-03-2026;Torno CNC01;Carlos S.;85,50;135 minutos;aberto
+OS-212;10/04/2026;Empilhadeira Elétrica;marcos lima;R$4250,90;4h;Concluido
+OS-213;8-01-2026;Empilhadeira Elétrica;FERNANDA COSTA;3100,00;45m;Concluído
+OS-214;2026-01-17;Retifica Plana;juliana mendes;R$ 240,00;30m;concluido
+OS-214;2026-01-17;Retifica Plana;juliana mendes;R$ 240,00;30m;concluido
+OS-215;25/02/2026;COMPRESSOR PRINCIPAL;F. Costa;2100,00;4h;Concluido
+OS-216;16-01-2026;Centro Usinagem;Roberto Alves;R$ 450,00;60 minutos;Pendente
+OS-217;12/01/26;Fresa Universal;Roberto A.;R$ 890,00;105 min;PENDENTE
+OS-218;2026-04-17;Torno CNC01;CARLOS SILVA;R$ 3.100,00;120 min;concluido
+OS-219;2026-04-15;Retifica Plana;Marcos L.;680,00;150;ABERTO
+OS-219;2026-04-15;Retifica Plana;Marcos L.;680,00;150;ABERTO
+OS-220;03/03/26;Fresa Univ.;MARCOS LIMA;3100.00;75;ABERTO
+OS-221;12/02/26;empilhadeira eletrica;Roberto Alves;R$320,75;2h30m;CONCLUÍDO
+OS-222;21-01-2026;Retífica Plana;MARCOS LIMA;150.00;75 minutos;concluido
+OS-223;05/02/2026;Centro de Usinagem;Roberto Alves;2100,00;210 min;aberto
+OS-224;2026-02-06;COMPRESSOR PRINCIPAL;Carlos S.;450.00;1h45m;aberto
+OS-225;2026-02-18;CENTRO DE USINAGEM;ANA SOUZA;R$2100,00;1h45m;PENDENTE
+OS-226;2026-04-06;Compressor Princ.;Carlos S.;R$ 450,00;180;Pendente
+OS-227;9-02-2026;COMPRESSOR PRINCIPAL;carlos silva;890,00;15 minutos;Concluido
+OS-228;8-03-2026;FRESA UNIVERSAL;Ana Souza;R$ 450,00;4h;concluido
+OS-229;10-01-2026;COMPRESSOR PRINCIPAL;Fernanda Costa;R$ 85,50;60 min;CONCLUÍDO
+OS-230;04/04/26;Prensa Hidraulica;Carlos Silva;R$240,00;150 minutos;Concluído
+OS-231;20/04/2026;prensa hidraulica;Marcos L.;0.00;45 minutos;Concluído
+OS-232;03/03/2026;EMPILHADEIRA ELÉTRICA;Carlos S.;450,00;180;Pendente
+OS-233;08/03/2026;retifica plana;CARLOS SILVA;1200,50;240 min;aberto
+OS-234;2026-04-21;Compressor Principal;Juliana M.;0.00;45;Concluído
+OS-235;10-03-2026;GERADOR DIESEL;carlos silva;320,75;240;aberto
+OS-236;04/03/26;EMPILHADEIRA ELÉTRICA;Juliana M.;680,00;30 minutos;aberto
+OS-237;26/03/26;Fresa Univ.;Carlos S.;1450.00;2h;Pendente
+OS-238;11/01/26;CENTRO DE USINAGEM;Roberto A.;R$150,00;75 minutos;CONCLUIDO
+OS-239;09/04/2026;Fresa Univ.;marcos lima;R$ 0,00;240 minutos;concluido
+OS-240;08/01/26;RETÍFICA PLANA;Roberto Alves;1450.00;150 minutos;pendente
+OS-241;25/04/2026;Compressor Princ.;FERNANDA COSTA;2100,00;45;concluido
+OS-242;17-04-2026;FRESA UNIVERSAL;Marcos L.;240,00;180 minutos;Concluído
+OS-243;28/02/2026;gerador diesel;Juliana M.;85,50;2h30m;Aberto
+OS-244;2026-03-10;Compressor Princ.;roberto alves;85.50;210 min;Concluido
+OS-245;12/01/26;gerador diesel;Roberto Alves;85,50;90 minutos;aberto
+OS-246;27/04/2026;Compressor Princ.;Juliana Mendes;R$890,00;2h30m;CONCLUÍDO
+OS-247;2026-02-25;Empilhadeira Elétrica;carlos silva;320.75;30m;Aberto
+OS-248;17/03/26;FRESA UNIVERSAL;ANA SOUZA;150,00;135;ABERTO
+OS-249;2026-02-19;Compressor Princ.;Roberto Alves;0;15m;Aberto
+OS-250;20/04/2026;GERADOR DIESEL;JULIANA MENDES;890.00;210 minutos;pendente
