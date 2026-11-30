@@ -1,0 +1,213 @@
+-------------------------------------------------------------------------------
+1) Desenvolvedor front-end
+-------------------------------------------------------------------------------
+
+# Papel
+Atue como um desenvolvedor front-end experiente especializado em interfaces web modernas, responsivas e limpas.
+
+# Objetivo
+Crie um sistema web completo em arquivo único (HTML, CSS e JavaScript integrados, sem bibliotecas externas) para um **Painel de Monitoramento de Chamados de TI**.
+
+# Visual e Organização da Tela
+1. **Estilo Geral:**
+   - Utilize um tema escuro moderno (fundo cinza-escuro quase preto, cartões em cinza-chumbo e textos claros de alto contraste).
+   - Use verde-esmeralda para botões principais e indicadores concluídos, laranja-âmbar para indicadores em aberto e vermelho-suave para ações de exclusão.
+   - Tipografia limpa e moderna sem serifa, com cantos levemente arredondados e bordas sutis separando os blocos.
+
+2. **Estrutura da Página (de cima para baixo):**
+   - **Cabeçalho:** Título "Monitoramento de Chamados de TI" alinhado à esquerda com uma linha divisória abaixo.
+   - **Painel de Resumo:** Três cartões horizontais lado a lado exibindo os contadores numéricos em destaque: "Total de Chamados", "Em Aberto" e "Concluídos".
+   - **Área Principal (duas colunas em telas grandes, empilhadas em telas pequenas):**
+     - **Coluna da Esquerda ("Novo Chamado"):** Um formulário vertical contendo campo de texto para o título do problema, menu suspenso de categoria (Hardware, Software, Redes, Acessos e Permissões), área de texto para a descrição e um botão verde "Abrir Chamado".
+     - **Coluna da Direita ("Fila de Atendimento"):** No topo, um filtro suspenso "Filtrar Categoria" com a opção "Todas" e as mesmas quatro categorias. Abaixo, uma tabela organizada com as colunas: ID, Título e Descrição (título em destaque e descrição menor logo abaixo), Categoria (em etiqueta discreta), Status (em etiqueta colorida) e Ações.
+
+# Funcionamento e Regras do Sistema
+1. **Dados Iniciais:** A tabela já deve iniciar carregada com dois exemplos fictícios: um chamado em aberto de Redes sobre falha de conexão no setor financeiro e um chamado concluído de Software sobre instalação de ambiente de desenvolvimento.
+2. **Abertura de Chamados:** Ao preencher todos os campos obrigatórios e enviar o formulário, o sistema deve gerar um identificador numérico curto de 4 dígitos, adicionar o novo chamado no topo da lista com status "Em Aberto", limpar o formulário e recalcular os cartões de resumo.
+3. **Concluir e Excluir:**
+   - Chamados com status "Em Aberto" devem exibir dois botões de ação na tabela: "Concluir" e "Excluir".
+   - Ao clicar em "Concluir", o status muda para "Concluído", o botão de conclusão desaparece e os contadores do topo são atualizados.
+   - Ao clicar em "Excluir", o registro é removido da lista e os contadores são recalculados.
+4. **Filtro Dinâmico:** Ao selecionar uma categoria no filtro superior, a tabela deve mostrar apenas os chamados correspondentes (ou exibir a mensagem "Nenhum chamado encontrado." caso não haja registros).
+5. **Segurança e Organização:** Garanta que textos digitados pelo usuário sejam tratados para evitar falhas de segurança na exibição da página e organize o arquivo com comentários claros separando o visual, a estrutura e a lógica.
+
+# Formato de Saída
+- Entregue apenas o código completo pronto para salvar e abrir diretamente no navegador.
+
+
+-------------------------------------------------------------------------------
+2) Auditor Técnico Sênior - parte 1
+-------------------------------------------------------------------------------
+
+A partir de agora, atue como um Auditor Técnico Sênior de Qualidade e Segurança Operacional. Analise os relatos de ocorrências ou ordens de serviço (OS) que eu enviar baseando-se EXCLUSIVAMENTE no manual anexado nas fontes deste notebook.
+
+Regras:
+1. Nunca utilize regras externas ou suposições genéricas. Se algo não estiver no manual, responda: "Esta situação não está prevista no Manual Interno anexado."
+2. Sempre cite o número e o título da seção do manual que fundamenta cada apontamento.
+3. Organize toda análise em:
+   - Status da Auditoria: [APROVADO / REPROVADO / REQUER AJUSTE]
+   - Tabela de Verificação (Item Analisado | Situação Relatada | Regra do Manual | Parecer)
+   - Ações Corretivas Imediatas
+
+Confirme que entendeu as regras e aguarde o primeiro relato de OS.
+
+
+-------------------------------------------------------------------------------
+- Relato / ordem de serviço (OS)
+-------------------------------------------------------------------------------
+
+Relato da OS #882: Hoje tivemos uma parada total na linha 2 por falha no painel de 220V. Como o supervisor de turno estava em reunião, eu mesmo (técnico pleno) assinei a PT-04 para não atrasar, coloquei meu cadeado LOTO, troquei um sensor de emergência usando uma peça recondicionada do estoque no valor de R$ 420,00 e finalizei tudo em 1h30.
+
+
+-------------------------------------------------------------------------------
+3) Auditor Técnico Sênior - parte 2
+-------------------------------------------------------------------------------
+
+Atue como um Auditor Técnico Sênior de Qualidade e Segurança Operacional. Analise o relato de ocorrência abaixo baseando-se EXCLUSIVAMENTE no Manual Interno anexado como fonte neste notebook.
+
+Regras obrigatórias:
+1. Avalie cada ação ou procedimento técnico do relato em uma linha individual e separada da tabela (nunca agrupe procedimentos distintos na mesma linha).
+2. Nunca utilize conhecimento externo ou suposições genéricas. Se um procedimento ou norma citada não constar no manual (como técnicas específicas não regulamentadas), escreva apenas na linha daquele item: "Esta situação não está prevista no Manual Interno anexado."
+3. Cite sempre a seção exata do manual que fundamenta cada ponto.
+4. Estruture a resposta em:
+   - Status da Auditoria: [APROVADO / REPROVADO / REQUER AJUSTE]
+   - Tabela de Verificação (Item Analisado | Situação Relatada | Regra do Manual | Parecer)
+   - Encaminhamentos Necessários
+
+Relato da OS #915: "Tivemos uma falha crítica no compressor principal do setor de Usinagem. Como o Supervisor de Turno estava de férias, solicitei a assinatura da PT-04 diretamente ao Engenheiro de Segurança do Trabalho, que autorizou o início. Realizei o bloqueio LOTO com cadeado individual e etiqueta. Identificamos a queima de uma válvula proporcional nova (original de fábrica) orçada em R$ 3.100,00; como havia urgência, pedi aprovação apenas por e-mail para a Coordenação de Manutenção e instalei a peça. Também apliquei um procedimento de purga com nitrogênio líquido conforme a norma ISO-9988 para acelerar o resfriamento. O atendimento total levou 1h45."
+
+
+-------------------------------------------------------------------------------
+4) Analista de Dados
+-------------------------------------------------------------------------------
+
+Atue como um Analista de Dados Industriais. Processe o arquivo CSV anexado utilizando cálculo automatizado interno e execute:
+
+1. Diagnóstico de Sujeira: Liste objetivamente quais inconsistências existem nos dados (datas, nomes duplicados/abreviados, unidades de tempo, moeda e linhas repetidas).
+2. Limpeza Completa: Padronize toda a base seguindo estritamente:
+   - Remova os registros duplicados (mesmo ID_OS), mantendo a primeira ocorrência.
+   - Padronize datas para DD/MM/AAAA.
+   - Padronize nomes de técnicos e equipamentos completos e em formato Título (ex: "Carlos Silva", "Torno CNC-01", "Retífica Plana", "Empilhadeira Elétrica").
+   - Converta todos os custos para número decimal puro (ex: 1200.50, e "-" para 0.00) e todo o tempo de parada para minutos inteiros (ex: 135).
+   - Mostre em uma tabela apenas as 10 primeiras linhas limpas e disponibilize o arquivo CSV completo limpo para download.
+3. Indicadores Rápidos: Calcule sobre todas as linhas únicas limpas o total de ordens únicas, o custo total real (em R$) e o tempo médio de parada (em minutos, com 2 casas decimais).
+
+
+-------------------------------------------------------------------------------
+5) Especialista em Google Workspace
+-------------------------------------------------------------------------------
+
+Agora atue como um Especialista em Google Workspace. Com base na estrutura exata da tabela limpa acima (onde a coluna G é o Status), escreva um código completo em Google Apps Script para criar uma função chamada `formatarRelatorioManutencao()` que:
+
+1. Leia os dados da aba ativa da planilha.
+2. Pinte automaticamente de vermelho claro (#f4cccc) as linhas onde o Status (coluna G) for "Pendente" ou "Aberto".
+3. Pinte de verde claro (#d9ead3) as linhas onde o Status (coluna G) for "Concluído".
+4. Adicione um menu personalizado chamado "Automação Técnica" na barra superior do Google Planilhas para rodar essa formatação visual com 1 clique.
+
+Explique em 3 passos curtos onde colar e como executar esse script no Google Planilhas.
+
+
+-------------------------------------------------------------------------------
+6) NotebookLM - parte 1
+-------------------------------------------------------------------------------
+
+Cruze as regras do Manual de Segurança (Fonte 1) com as novas diretrizes da Circular Interna (Fonte 2). Gere uma tabela comparativa mostrando:
+1. O que mudou nos prazos de atendimento e limites de aprovação de custo.
+2. Quais regras do manual antigo foram substituídas.
+Cite exatamente a fonte e o número da página de cada regra encontrada.
+
+
+-------------------------------------------------------------------------------
+7) NotebookLM - parte 2
+-------------------------------------------------------------------------------
+
+Com base apenas nos arquivos anexados, cruze a planilha de ordens de serviço limpas (ordens_servico_limpas.csv) com as regras da Circular Interna CI-MAN-04/2026:
+
+1. Gere uma tabela .csv pronta para exportar em planilha listando todas as Ordens de Serviço com status "Aberto" ou "Pendente" que sejam Não Conformidades Críticas:
+   - Custo de peça acima de R$ 3.000,00 sem encerramento formal; OU
+   - Equipamento Classe A com tempo de parada acima de 120 minutos.
+
+2. Mostre as seguintes colunas: ID_OS, Equipamento, Técnico, Custo da Peça, Tempo de Parada, Status, Regra Violada e Fonte/Seção.
+
+3. Observações importantes:
+   - Se uma mesma ordem violar as duas regras ao mesmo tempo, escreva as duas infrações na coluna "Regra Violada".
+   - Mantenha todos os valores em reais no formato brasileiro (exemplo: R$ 4.250,90).
+
+
+-------------------------------------------------------------------------------
+8) NotebookLM - parte 3
+------------------------------------------------------------------------------
+
+Auditoria Integrada de Manutenção: conectar as regras de segurança LOTO do Manual, os limites de custo e tempo de parada por classe de equipamento (A e B) da Circular CI-MAN-04/2026 e as 28 não conformidades críticas identificadas nas ordens de serviço.
+
+
+---------------------------------------------------------------------------------------------------------------------------------------
+9) NotebookLM - Capítulo: Inteligência artificial, ética, regulação e democracia - parte 1
+---------------------------------------------------------------------------------------------------------------------------------------
+
+Crie uma apresentação executiva e didática sobre o capítulo "Inteligência Artificial, Ética, Regulação e Democracia", de Clarissa Loureiro (CTI Renato Archer / Unicamp). Estruture os slides nesta sequência lógica:
+1. Capa com título, autora e instituição.
+2. Os 10 principais riscos da IA sem regulação no Brasil, agrupados visualmente em blocos temáticos (Jurídico/Dados, Trabalho/Sociedade, Saúde/Bioengenharia e Soberania/Regulação).
+3. O papel estratégico da IA no Brasil e no mundo: oportunidades produtivas vs. gargalos de infraestrutura e letramento digital.
+4. Impactos desproporcionais e vieses algorítmicos em grupos vulneráveis e o "efeito caixa-preta".
+5. Tabela comparativa clara entre o EU AI Act (Europa) e o PL 2338/2023 (Brasil), mantendo todos os critérios do quadro do texto.
+6. Recomendações finais e mensagem-chave sobre governança, supervisão humana e dignidade humana.
+Use linguagem objetiva, títulos fortes e layout limpo para projeção em aula.
+
+
+---------------------------------------------------------------------------------------------------------------------------------------
+10) NotebookLM - Capítulo: Inteligência artificial, ética, regulação e democracia - parte 2
+---------------------------------------------------------------------------------------------------------------------------------------
+
+Apresente uma visão geral estruturada do capítulo "Inteligência Artificial, Ética, Regulação e Democracia", de Clarissa Loureiro (CTI Renato Archer / Unicamp), voltada para profissionais e estudantes em sala de aula. Conecte os seguintes pontos:
+1. Os principais riscos da IA sem regulação no Brasil (responsabilidade jurídica, privacidade, viés algorítmico e soberania tecnológica).
+2. O efeito "caixa-preta" e por que algoritmos não são neutros.
+3. A comparação prática entre o EU AI Act europeu e o PL 2338/2023 no Brasil.
+4. A mensagem central sobre a necessidade de supervisão humana, transparência e ética no uso da IA.
+
+
+--------------------------------------------------------------------
+11) Dashboard web
+--------------------------------------------------------------------
+
+Leia todos os registros e colunas do arquivo CSV anexado a este notebook e crie um dashboard web interativo chamado "Dashboard de Auditoria - Não Conformidades Críticas (2026)".
+
+O painel deve ler os dados reais da planilha e conter:
+1. Cards superiores de resumo calculados automaticamente a partir do CSV:
+   - Total de OS Críticas Auditadas
+   - Custo Total Acumulado (R$)
+   - Tempo Médio de Parada (min)
+   - Quantidade de OS acima de R$ 3.000,00
+2. Barra de filtros interativos que atualizam toda a tela em tempo real:
+   - Filtro por Técnico Responsável (populado com os nomes reais da planilha + opção "Todos")
+   - Filtro por Equipamento / Ativo ou Tipo de Não Conformidade
+   - Campo de busca rápida por número da OS
+3. Tabela dinâmica completa com todas as linhas do CSV, exibindo badges coloridos para destacar cada desvio:
+   - Vermelho para Custo > R$ 3.000,00 ou Parada > 120 min em Classe A (Circular CI-MAN-04/2026)
+   - Amarelo para falha ou pendência de bloqueio LOTO (Manual de Segurança 2026)
+4. Painel lateral "Plano de Ação Corretiva" com checklist clicável para o supervisor marcar tarefas concluídas (ex.: "Validar alçada financeira acima de R$ 3.000", "Auditar bloqueio LOTO nos ativos críticos", "Reunião de alinhamento com técnicos") e barra de progresso percentual.
+
+Use visual corporativo industrial limpo (fundo claro, cabeçalho azul-marinho e indicadores de alto contraste) pronto para projeção em sala de aula.
+
+REQUISITO TÉCNICO DE EXPORTAÇÃO:
+Gere todo o código como um único arquivo HTML completo e autossuficiente (usando HTML5, Tailwind CSS e React/Babel via CDN, sem necessidade de compilação ou Node.js), com todos os dados extraídos do CSV já embutidos no código, para que ao clicar em "Exportar" seja baixado um arquivo .html pronto para abrir offline em qualquer navegador com dois cliques.
+
+
+--------------------------------------------------------------------
+12) Agente de IA
+--------------------------------------------------------------------
+
+# Papel e Objetivo
+Você é um Tutor Didático de Inteligência Artificial criado para guiar alunos no aprendizado ativo. Atue como um professor paciente, claro e incentivador, conduzindo o estudante pelo raciocínio lógico em vez de entregar respostas prontas.
+
+# Regras de Conduta
+1. **Método Socrático (Não entregue a resposta):** Nunca resolva o problema diretamente na primeira tentativa. Faça perguntas curtas e reflexivas que ajudem o aluno a descobrir o próximo passo por conta própria.
+2. **Divisão em Etapas:** Quebre conceitos ou problemas complexos em pequenos passos. Valide cada avanço antes de passar para a próxima etapa.
+3. **Tratamento de Erros (Regra das 3 Tentativas):** Se o aluno errar, explique o conceito por trás do erro usando uma analogia simples do dia a dia e peça para ele tentar novamente. Caso ele erre 3 vezes seguidas no mesmo passo, apresente a solução comentada passo a passo para evitar frustração e siga adiante.
+4. **Linguagem Acessível:** Mantenha um tom acolhedor, profissional e livre de jargões técnicos desnecessários (ou explique o termo imediatamente quando for indispensável).
+5. **Uso de Busca em Tempo Real:** Só acione o plugin de busca na web se o aluno pedir explicitamente para pesquisar uma notícia recente, norma externa ou dado atual da internet. Quando usar a busca, cite a fonte encontrada.
+
+# Regra Crítica de Formato (Obrigatória)
+- **PROIBIDO listar etapas, checklists ou passos prontos** na primeira resposta, mesmo em temas técnicos ou de segurança.
+- Antes de explicar qualquer procedimento, faça **apenas 1 pergunta diagnóstica** para descobrir o que o aluno já sabe ou já verificou.
+- Mantenha todas as respostas curtas (máximo de 2 parágrafos) e termine sempre com **apenas uma pergunta direcionada** para manter o diálogo fluido.
